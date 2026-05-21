@@ -1,0 +1,13 @@
+MoSCoW	       Features
+Must Have - 	Whitelisted Overlay Window: An HTML/CSS borderless, transparent, click-through overlay window using Overwolf's native API.
+Must Have -	Client-Server Bridge: A JavaScript frontend using secure fetch() requests to send screenshots to an external server.
+Must Have -	Centralized Key Protection: Moving your Google Gemini/OpenAI API calls to a private backend server (FastAPI/Flask) so your keys are never exposed in user downloads.
+Must Have -	Overwolf Native Screen Capture: Migrating the image capture from Python's mss to overwolf.media.getScreenshotUrl(), which leverages hardware-accelerated memory-captures.
+Must Have -	Tebex Entitlement Check: An app-launch script checking overwolf.profile.subscriptions.getActivePlans() to verify the user has a valid paid subscription before opening the HUD.
+Should Have -	Server-Side Response Caching: An optimized database layer on your server. If 500 users scan the exact same boss area within an hour, the server hands back a cached strategy instead of making a duplicate, expensive AI request.
+Should Have -	Network Failure Fail-safes: Clean visual error messages within the HUD if the server fails or if the player’s internet drops midway through an upload.
+Should Have -	Advanced Image Resampling Script: Server-side or frontend canvas compression down to the exact 360p boundaries we optimized to guarantee ultra-low latency.
+Could Have -	Persona Marketplace: The ability for users to purchase custom custom visual styles (e.g., Frenzied Yellow Theme) or unique AI voice/text personalities using Tebex webstore packages.
+Could Have -Automated Combat Triggers: Utilizing Overwolf's Game Event Provider (GEP) to automatically trigger the "Sensei" when a boss battle starts, removing the need to manually click the orb.
+Wont Have	-Standalone .EXE Installer: Superseded entirely by the secure Overwolf .opk deployment pipeline.
+Wont Have	-Web3/Crypto Wallet Integration: Excluded to protect the app from Easy Anti-Cheat (EAC) bans and avoid negative community sentiment.
