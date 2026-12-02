@@ -1,10 +1,10 @@
-# FingerReader — Product Documentation
+# Gnan — Product Documentation
 
-FingerReader is an on-demand, spoiler-controlled gameplay assistant built for the Overwolf platform.
+Gnan is an on-demand, spoiler-controlled gameplay assistant built for the Overwolf platform.
 
-The application allows players to request contextual help without leaving their game. When the player activates FingerReader, the application temporarily hides its overlay, captures the active game frame, analyzes the visual context using a multimodal AI model, and provides a progressive hint.
+The application allows players to request contextual help without leaving their game. When the player activates Gnan, the application temporarily hides its overlay, captures the active game frame, analyzes the visual context using a multimodal AI model, and provides a progressive hint.
 
-FingerReader is initially designed for Elden Ring, while the product and technical architecture are structured to support additional games in the future.
+Gnan is initially designed for Elden Ring, while the product and technical architecture are structured to support additional games in the future.
 
 ## Product Vision
 
@@ -12,7 +12,7 @@ To help players overcome moments of confusion or difficulty without forcing them
 
 ## Core Value Proposition
 
-FingerReader provides:
+Gnan provides:
 
 - On-demand contextual gameplay assistance
 - Spoiler-controlled progressive hints
@@ -73,7 +73,7 @@ Includes:
 
 ## Target Users
 
-FingerReader is designed for:
+Gnan is designed for:
 
 - New players
 - Returning players
@@ -84,7 +84,7 @@ FingerReader is designed for:
 
 ## Progressive Hint Model
 
-FingerReader uses three levels of assistance:
+Gnan uses three levels of assistance:
 
 1. **Nudge**  
    A minimal, spoiler-controlled suggestion.
@@ -99,7 +99,7 @@ The player controls how much information is revealed.
 
 ## Privacy Principles
 
-FingerReader is designed around the following principles:
+Gnan is designed around the following principles:
 
 - Screenshots are captured only after explicit user action.
 - The overlay temporarily disappears before capture.
@@ -111,7 +111,7 @@ FingerReader is designed around the following principles:
 
 ## Business Model
 
-FingerReader follows a freemium subscription model.
+Gnan follows a freemium subscription model.
 
 ### Free Plan
 
@@ -160,7 +160,7 @@ The next development focus is progressive-hint context reuse, identity integrati
 
 ## Repository Purpose
 
-This repository contains product-management and UX documentation for FingerReader.
+This repository contains product-management and UX documentation for Gnan.
 
 The source code is maintained separately.
 
